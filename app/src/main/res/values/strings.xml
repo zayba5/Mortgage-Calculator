@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Mortgage Calculator by Zayba Syed</string>
+    <string name="invalid_input">Invalid input. Please enter a valid number.</string>
+    <string name="press_calculate">Press Calculate for monthly payments.</string>
+    <string name="rate">Rate: %s%%</string>
+    <string name="result">Monthly payment: $%.2f</string>
+</resources>
