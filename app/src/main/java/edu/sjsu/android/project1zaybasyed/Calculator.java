@@ -14,7 +14,6 @@ public class Calculator {
             result = (principle * J) / temp + tax;
         }
 
-        // Round to 2 decimal places
         return Math.round(result * 100.0) / 100.0;
     }
 }

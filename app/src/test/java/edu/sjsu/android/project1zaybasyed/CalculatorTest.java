@@ -16,14 +16,14 @@ public class CalculatorTest {
     @Test
     public void testWithTax() {
         double actual = Calculator.calculate(principle, 5.5, 15, true);
-        double expected = 91.71; // Example value with tax
+        double expected = 91.71;
         assertEquals(expected, actual, 0.001);
     }
 
     @Test
     public void testZeroRate() {
         double actual = Calculator.calculate(principle, 0.0, 15, false);
-        double expected = 55.56; // Principle divided by total months
+        double expected = 55.56;
         assertEquals(expected, actual, 0.001);
     }
 }

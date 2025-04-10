@@ -21,10 +21,11 @@
         android:id="@+id/seekBar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        app:layout_constraintTop_toBottomOf="@+id/principleInput"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/principleInput" />
 
     <TextView
         android:id="@+id/rateText"
@@ -45,7 +46,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <RadioButton android:id="@+id/r15" android:text="15 Years" android:layout_height="50dp" android:layout_width="100dp"/>
+        <RadioButton android:id="@+id/r15" android:text="15 Years" android:layout_height="50dp" android:layout_width="100dp" android:checked= "true" />
         <RadioButton android:id="@+id/r20" android:text="20 Years" android:layout_height="50dp" android:layout_width="100dp" />
         <RadioButton android:id="@+id/r30" android:text="30 Years" android:layout_height="50dp" android:layout_width="100dp" />
     </RadioGroup>
