@@ -1,7 +1,16 @@
 <resources>
-    <string name="app_name">Mortgage Calculator by Zayba Syed</string>
-    <string name="invalid_input">Invalid input. Please enter a valid number.</string>
-    <string name="press_calculate">Press Calculate for monthly payments.</string>
-    <string name="rate">Rate: %s%%</string>
-    <string name="result">Monthly payment: $%.2f</string>
+<string name="app_name">Mortgage Calculator by Zayba Syed</string>
+<string name="hint_enter_principle_amount">Enter Principle Amount</string>
+<string name="invalid_input">Invalid input. Please enter a valid number.</string>
+<string name="rate_label">Rate: %s%% </string>
+<string name="year_15">15 Years</string>
+<string name="year_20">20 Years</string>
+<string name="year_30">30 Years</string>
+<string name="include_taxes_insurance">Includes Taxes and Insurance (0.1%)</string>
+<string name="calculate_button">Calculate</string>
+<string name="uninstall_button">Uninstall</string>
+<string name="press_calculate">Press calculate to view result</string>
+<string name="result">Monthly payment: $%.2f</string>
+<string name="menu_language">Language Settings</string>
 </resources>
+

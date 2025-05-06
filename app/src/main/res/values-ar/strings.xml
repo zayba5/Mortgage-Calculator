@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">حاسبة الرهن العقاري بواسطة زيبا سيد</string>
+    <string name="hint_enter_principle_amount">أدخل مبلغ الأصل</string>
+    <string name="invalid_input">إدخال غير صالح. يرجى إدخال رقم صحيح.</string>
+    <string name="rate_label">النسبة: %s%%</string>
+    <string name="year_15">15 سنة</string>
+    <string name="year_20">20 سنة</string>
+    <string name="year_30">30 سنة</string>
+    <string name="include_taxes_insurance">يشمل الضرائب والتأمين (0.1٪)</string>
+    <string name="calculate_button">احسب</string>
+    <string name="uninstall_button">إلغاء التثبيت</string>
+    <string name="press_calculate">اضغط على زر الحساب لعرض النتيجة</string>
+    <string name="result">الدفع الشهري: $%.2f</string>
+    <string name="menu_language">إعدادات اللغة</string>
+</resources>

@@ -35,7 +35,7 @@ public class MainActivity extends AppCompatActivity {
         binding.seekBar.setOnSeekBarChangeListener(new SeekbarAdapter() {
             @Override
             public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                binding.rateText.setText(getString(R.string.rate, progress / 10.0));
+                binding.rateText.setText(getString(R.string.rate_label, progress / 10.0));
                 reset();
             }
         });
@@ -94,4 +94,21 @@ public class MainActivity extends AppCompatActivity {
         intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         startActivity(intent);
     }
+
+    @Override
+    public boolean onCreateOptionsMenu(android.view.Menu menu) {
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(android.view.MenuItem item) {
+        if (item.getItemId() == R.id.action_language) {
+            Intent intent = new Intent(android.provider.Settings.ACTION_LOCALE_SETTINGS);
+            startActivity(intent);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
+
 }
